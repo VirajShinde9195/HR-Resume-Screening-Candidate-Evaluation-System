@@ -1,0 +1,90 @@
+analyze_resume:
+  description: |
+    Read the resume carefully.
+
+    Extract
+
+    - Candidate Name
+    - Email
+    - Phone
+    - Education
+    - Experience
+    - Projects
+    - Certifications
+
+    Return detailed summary.
+
+  expected_output: Resume Summary
+
+
+extract_skills:
+  description: |
+    Extract
+
+    - Technical Skills
+    - Soft Skills
+    - Programming Languages
+    - Frameworks
+    - Tools
+    - Databases
+
+  expected_output: Skills Profile
+
+
+candidate_evaluation:
+  description: |
+    Evaluate candidate.
+
+    Give
+
+    Score out of 100
+
+    Strengths
+
+    Weaknesses
+
+    Hiring Recommendation
+
+  expected_output: Candidate Evaluation
+
+
+generate_questions:
+  description: |
+    Generate
+
+    5 HR Questions
+
+    5 Technical Questions
+
+    5 Coding Questions
+
+    5 Scenario Questions
+
+  expected_output: Interview Questions
+
+
+hr_decision:
+  description: |
+    Decide
+
+    Shortlist
+
+    Hold
+
+    Reject
+
+  expected_output: Hiring Recommendation
+
+
+email_generation:
+  description: |
+    Generate HR Email according to recommendation.
+
+  expected_output: Email Draft
+
+
+generate_report:
+  description: |
+    Create Final Candidate Assessment Report.
+
+  expected_output: Final Report
